@@ -39,7 +39,7 @@ export default function RootLayout({ children }: LayoutProps<"/">) {
     >
       <body className="min-h-full flex flex-col bg-[#05070f] text-[#dbe4ff]">
         {children}
-        <footer className="mt-auto py-4 text-center text-[11px] font-pixel-body text-[#4a5a86] px-4">
+        <footer className="mt-auto py-4 text-center text-xl leading-snug font-pixel-body text-[#4a5a86] px-4">
           Unofficial fan project — race data via{" "}
           <a
             href="https://openf1.org"
@@ -60,7 +60,7 @@ export default function RootLayout({ children }: LayoutProps<"/">) {
             <img
               src="https://dumbfun.lol/logos/dumb_fun_face.png"
               alt=""
-              className="h-3 w-3"
+              className="h-5 w-auto"
             />
             a dumb fun project
           </a>
